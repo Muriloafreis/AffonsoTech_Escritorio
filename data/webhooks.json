@@ -1,0 +1,20 @@
+[
+  {
+    "id": "23389ef2-942b-44fc-b4fa-ddcaeea108a6",
+    "nome": "Webhook Padrão (OUTBOUND_WEBHOOK_URL)",
+    "url": "https://hook.us2.make.com/o0c93bh22zcqishprnuv4qfscyx9ifny",
+    "canal": "todos",
+    "ativo": true,
+    "padrao": true,
+    "criado_em": "2026-12-02T07:24:19.264Z"
+  },
+  {
+    "id": "0cece8b0-0d9f-4d18-b2eb-962193447ca1",
+    "nome": "Webhook Make 2",
+    "url": "https://hook.us2.make.com/mlcfgj4cyhcx4tkmwxcptj5fwv1wlacc",
+    "canal": "todos",
+    "ativo": true,
+    "padrao": false,
+    "criado_em": "2026-12-02T07:46:15.257Z"
+  }
+]

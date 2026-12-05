@@ -1,0 +1,6 @@
+{
+  "name": "Affonso Tech — Estúdio de Conteúdo IA",
+  "description": "Estúdio de produção de roteiros para Instagram Reels e legendas estratégicas com pipeline de 3 agentes de IA para cibersegurança, hardware e suporte técnico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
